@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>404 — Page Not Found | Chisne Innovations</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #05050f 0%, #0a0a2e 55%, #0d0520 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #e2e8f0;
+      padding: 2rem;
+    }
+    .wrap { max-width: 520px; }
+    .logo-ring {
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(6,182,212,0.12), rgba(139,92,246,0.12));
+      border: 2px solid rgba(6,182,212,0.3);
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 2rem;
+      overflow: hidden;
+    }
+    .logo-ring img {
+      width: 68px;
+      height: 68px;
+      object-fit: contain;
+    }
+    .code {
+      font-size: clamp(5rem, 20vw, 8rem);
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.75rem;
+    }
+    p {
+      font-size: 0.97rem;
+      color: #94a3b8;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      background: linear-gradient(135deg, #06b6d4, #0891b2);
+      color: #ffffff;
+      box-shadow: 0 4px 20px rgba(6,182,212,0.35);
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(6,182,212,0.5); }
+    .brand {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: rgba(148,163,184,0.5);
+    }
+    .brand a { color: #06b6d4; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo-ring">
+      <img src="images/logo-icon.png" alt="Chisne Innovations">
+    </div>
+    <div class="code" aria-hidden="true">404</div>
+    <h1>Page Not Found</h1>
+    <p>The page you're looking for doesn't exist or may have been moved. Let's get you back to where you need to be.</p>
+    <a href="/" class="btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      Back to Home
+    </a>
+    <p class="brand">
+      &copy; <script>document.write(new Date().getFullYear())</script> <a href="/">Chisne Innovations</a> — Web Design &middot; Data Science &middot; Cyber Security
+    </p>
+  </div>
+</body>
+</html>
